@@ -5,7 +5,7 @@ function setRollweg() {
     if (!vinyl) return;
 
     // Position ohne die aktuelle Verschiebung messen (Rahmen + Abstand im Rahmen)
-    let rahmen = vinyl.parentElement.getBoundingClientRect();
+    let rahmen = vinyl.offsetParent.getBoundingClientRect();
     let rechtsVonPlatte = rahmen.left + vinyl.offsetLeft + vinyl.offsetWidth;
     let abstandZumRand = document.documentElement.clientWidth - rechtsVonPlatte - 16;
 

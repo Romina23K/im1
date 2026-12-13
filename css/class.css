@@ -21,16 +21,13 @@
 
 .album-cover {
     position: relative;
-    width: min(686px,1536px);
+    /* etwa so breit wie das Louis-Foto unten (700px hoch ≈ 525px breit) */
+    width: min(525px, 100%);
     margin-right: 12%;
 }
 .album-cover label {
     display: block;
     cursor: pointer;
-}
-/* Rahmen für Cover + Platte: die Platte wird an diesem Rahmen ausgerichtet */
-.platte {
-    position: relative;
 }
 .cover {
     position: relative;
