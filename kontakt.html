@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="DE-ch">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontakt</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/class.css">
+    <link rel="stylesheet" href="./css/id.css">
+    <link  rel="stylesheet" href="./css/button.css">
+</head>
+<body>
+<header>
+    <nav>
+        <button> Modus ändern</button>
+       <link><a href="index.html">HOME</a>
+        <link><a href="aboutme.html">ABOUT ME</a>
+        <link><a href="kontakt.html" id="kontakt">KONTAKT</a>
+    </nav>
+</header>
+<main>
+    <section>
+        <h1 class="pagetitle" >Kontaktformular</h1>
+        <form class="contact" method="get">
+            <label class="contact" >Name</label>
+            <label>
+                <input type="text" name="name" required>
+            </label>
+            <label class="contact">Email-Adresse</label>
+            <label for="email"></label><input type="email" id="email" name="email" required>
+            <label id="message" class="contact">Nachricht</label>
+            <label for="nachricht"></label><textarea id="nachricht" name="nachricht" rows="5" required></textarea>
+            <button id="send" class="contact">Absenden</button>
+        </form>
+    </section>
+</main>
+</body>
+</html>

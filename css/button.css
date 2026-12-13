@@ -1,0 +1,77 @@
+button{
+    background-color: var(--banner);
+    color: var(--bannertext);
+    font-family: Anton, serif;
+    font-size: 20px;
+    padding: 20px;
+    margin-left: 10px}
+
+
+/* Projekt */
+:root {
+    /* Light */
+    /* color */
+    --banner: #c34d25;
+    --bannertext: #eaf8f8;
+    --feld: #d9d9d9;
+    --hintergrund: #eaf8f8;
+    --text: #000000;
+    --titel: #ffca29;
+    --untertitel: #ff6c3a;
+    --footer: #FFE852FF;
+}
+
+[data-theme="dark"]{
+    --banner: #ffca29;
+    --bannertext: #3a2a35;
+    --feld: #c34d25;
+    --hintergrund: #3a2a35;
+    --text: #eaf8f8;
+    --titel: #c34d25;
+    --untertitel: #ffe852;
+    --footer: #ffca29;
+}
+.mode-toggle {
+    background-color: var(--banner);
+    color: var(--bannertext);
+    font-family: Anton, serif;
+    font-size: 20px;
+    cursor: pointer;
+    display: inline-block;
+    margin: 0;
+    padding: 20px;
+
+}
+#mode-toggle:focus-visible + .mode-toggle {
+    outline: 4px solid var(--titel);
+    outline-offset: -8px;
+}
+:root:has(#mode-toggle:checked) {
+    --banner: #ffca29;
+    --bannertext: #3a2a35;
+    --feld: #c34d25;
+    --hintergrund: #3a2a35;
+    --text: #eaf8f8;
+    --titel: #c34d25;
+    --untertitel: #ffe852;
+    --footer: #ffca29;
+}
+
+body {
+    transition: background-color 0.x4s, color 0.4s;}
+
+@media (prefers-reduced-motion: reduce) {
+    .vinyl,
+    .tracklist,
+    body {
+        transition: none;
+    }
+}
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}

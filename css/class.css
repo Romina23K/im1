@@ -1,0 +1,130 @@
+.title {
+    color: var(--text);
+    font-family: Anton, serif;
+    font-size: 30px;
+
+}
+
+.pagetitle {
+    color: var(--titel);
+    font-family: Anton, serif;
+    font-size: 50px;
+    margin-left: 10px;
+}
+
+.text {
+    color: var(--text);
+    font-family: "Big Shoulders", serif;
+    font-size: 20px;
+    margin-right: 500px;
+}
+
+.album-cover {
+    position: relative;
+    width: min(686px,1536px);
+    margin-right: 12%;
+}
+.album-cover label {
+    display: block;
+    cursor: pointer;
+}
+/* Rahmen für Cover + Platte: die Platte wird an diesem Rahmen ausgerichtet */
+.platte {
+    position: relative;
+}
+.cover {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4286 / 4000;
+}
+
+/* Platte liegt hinter dem Cover, nur ein kleiner Rand schaut rechts hervor */
+.vinyl {
+    position: absolute;
+    z-index: 1;
+    top: 3%;
+    left: 10%;
+    width: 94%;
+    height: auto;
+    transition: transform 1.6s ease-in-out;
+}
+
+/* Beim Klick rollt die Platte nach rechts heraus (verschieben + drehen) */
+#vinyl-toggle:checked + label .vinyl {
+    /* --rollweg wird in js/platte.js berechnet (bis zum rechten Rand) */
+    transform: translateX(var(--rollweg, 100%)) rotate(1turn);
+}
+.album:has(#vinyl-toggle:checked) .tracklist {
+    opacity: 0;
+    visibility: hidden;
+    translate: 0 48px;
+}
+
+/* Tastatur-Fokus sichtbar machen */
+#vinyl-toggle:focus-visible + label {
+    outline: 4px solid var(--untertitel);
+    outline-offset: 6px;
+}
+
+
+.tracklist {
+        color: var(--text);
+        width: 505px;
+        max-width: 100%;
+        padding: 20px 24px 24rem;
+        border: 10px double var(--untertitel);
+        font-size: 22px;
+        line-height: 1.2;
+        font-family: "Big Shoulders", serif;
+        transition: opacity 0.6s, translate 0.6s, visibility 0.6s;
+    }
+
+    .tracklist h2 {
+        font-size: 48px;
+        line-height: 1;
+        margin-bottom: 12px;
+        font-family: Anton, serif;
+        margin-top: 5px;
+    }
+
+    .tracklist ol {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .tracklist li {
+        display: flex;
+        justify-content: space-between;
+    }
+
+
+.album {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 32px;
+        padding: 0 16px 96px;
+        overflow-x: clip;            /* Platte erzeugt keinen Scrollbalken */
+    }
+.Why {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: center;
+
+}
+.Why img {
+    height: 700px;
+    object-fit: cover;
+
+}
+.Why p {
+    flex: 1 1 1;
+    max-width: 529px;
+    line-height: 1.25;
+}

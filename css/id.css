@@ -1,0 +1,52 @@
+#maintitle {
+    color: var(--titel);
+    font-family: Anton, serif;
+    font-size: 70px;
+    text-align: center;
+    margin-bottom: 0;
+}
+#maintitle2{
+    color: var( --untertitel);
+    font-family: Anton, serif;
+    font-size: 60px;
+    text-align: center;
+    margin-top: 0;
+}
+#home{
+    text-decoration: underline;
+}
+#me{
+    text-decoration: underline;
+}
+
+#kontakt {
+    text-decoration: underline;
+}
+#video {
+    margin-bottom: 20px;
+    border: 4px double var(--banner);
+    padding: 2px;
+}
+
+#louis {
+    border: 8px double var(--banner);
+    padding: 2px;
+}
+
+#message {
+    padding-bottom: 60px;
+}
+#send{
+    margin-left: 20px;
+    margin-right: 50px;
+    padding: 20px;
+}
+
+#nachricht {
+    padding: 50px;
+}
+
+#ich {
+    border: 8px double var(--feld);
+    padding: 2px;
+}
